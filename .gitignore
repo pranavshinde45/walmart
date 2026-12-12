@@ -1,0 +1,18 @@
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Databricks credentials
+**/profiles.yml
+
+# Logs
+*.log
+logs/
+airflow/logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
